@@ -1,5 +1,22 @@
 [
   {
+    "id": "google-2026-11-30-001",
+    "date": "2026-11-30",
+    "week": "2026-W49",
+    "platform": "google",
+    "title": "What this year’s Black Friday trends say about how people shop",
+    "titleOriginal": "What this year’s Black Friday trends say about how people shop",
+    "summary": "Hero graphic",
+    "category": "other",
+    "importance": "low",
+    "source": "Google Ads & Commerce Blog",
+    "sourceUrl": "https://blog.google/products-and-platforms/products/shopping/black-friday-trends-2026/",
+    "tags": [],
+    "fetchedAt": "2026-12-01T13:31:11.560334+08:00",
+    "dateConfidence": "high",
+    "imageUrl": null
+  },
+  {
     "id": "linkedin-2026-11-23-001",
     "date": "2026-11-23",
     "week": "2026-W48",
