@@ -1,0 +1,21 @@
+[
+  {
+    "id": "youtube-2026-12-07-001",
+    "date": "2026-12-07",
+    "week": "2026-W50",
+    "platform": "youtube",
+    "title": "Chucky (MrBeast) on Dynamic Thumbnails, Video A/B, and the YouTube Algorithm",
+    "titleOriginal": "Chucky (MrBeast) on Dynamic Thumbnails, Video A/B, and the YouTube Algorithm",
+    "summary": "MrBeast’s Chucky and YouTube’s Todd Beaupré explain how Dynamic Thumbnails and A/B testing optimize viewer engagement.",
+    "category": "creative",
+    "importance": "medium",
+    "source": "YouTube Official Blog",
+    "sourceUrl": "https://blog.youtube/creator-and-artist-stories/chucky-mrbeast-dynamic-thumbnails-video-ab-youtube-algorithm/",
+    "tags": [
+      "video"
+    ],
+    "fetchedAt": "2026-12-08T12:52:53.792628+08:00",
+    "dateConfidence": "high",
+    "imageUrl": null
+  }
+]
