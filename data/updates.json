@@ -1,5 +1,58 @@
 [
   {
+    "id": "tiktok-2026-12-09-001",
+    "date": "2026-12-09",
+    "week": "2026-W50",
+    "platform": "tiktok",
+    "title": "From content creation to campaign management: Explore what's possible with AI on TikTok",
+    "titleOriginal": "From content creation to campaign management: Explore what's possible with AI on TikTok",
+    "summary": "Learn how to put AI to work across content creation, campaign management, and agentic workflows with a new learning path from TikTok Academy.",
+    "category": "ad-product",
+    "importance": "low",
+    "source": "TikTok for Business Blog",
+    "sourceUrl": "https://ads.tiktok.com/business/en-US/blog/tiktok-academy-ai-solutions",
+    "tags": [
+      "ai"
+    ],
+    "fetchedAt": "2026-12-10T14:09:56.694536+08:00",
+    "dateConfidence": "medium",
+    "imageUrl": null
+  },
+  {
+    "id": "linkedin-2026-12-09-001",
+    "date": "2026-12-09",
+    "week": "2026-W50",
+    "platform": "linkedin",
+    "title": "How LinkedIn Audience Network Is Evolving for Quality and Value",
+    "titleOriginal": "How LinkedIn Audience Network Is Evolving for Quality and Value",
+    "summary": "Get inspiration, insight and innovative ideas",
+    "category": "targeting",
+    "importance": "low",
+    "source": "LinkedIn Marketing Blog",
+    "sourceUrl": "https://www.linkedin.com/business/marketing/blog/linkedin-ads/linkedin-audience-network-quality-value",
+    "tags": [],
+    "fetchedAt": "2026-12-10T14:09:56.694536+08:00",
+    "dateConfidence": "medium",
+    "imageUrl": null
+  },
+  {
+    "id": "moloco-2026-12-08-001",
+    "date": "2026-12-08",
+    "week": "2026-W50",
+    "platform": "moloco",
+    "title": "Mobile kept playing: How the launch of GTA VI impacted mobile gaming",
+    "titleOriginal": "Mobile kept playing: How the launch of GTA VI impacted mobile gaming",
+    "summary": "What happens to the rest of the industry when a launch that big lands? Did players leave their mobile games behind? Did advertisers run for cover? We dug into our data to find out.",
+    "category": "ad-product",
+    "importance": "high",
+    "source": "Moloco Blog",
+    "sourceUrl": "https://www.moloco.com/blog/how-gta-vi-impacted-mobile-gaming",
+    "tags": [],
+    "fetchedAt": "2026-12-10T14:09:56.694536+08:00",
+    "dateConfidence": "medium",
+    "imageUrl": "https://cdn.prod.website-files.com/6a75c3c48c131784ac3ab3da/6b198ebc87f57d03666b7fca_Blog%20Thumbnail%20800x450.png"
+  },
+  {
     "id": "pinterest-2026-12-08-001",
     "date": "2026-12-08",
     "week": "2026-W50",
