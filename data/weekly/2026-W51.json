@@ -1,0 +1,36 @@
+[
+  {
+    "id": "linkedin-2026-12-14-001",
+    "date": "2026-12-14",
+    "week": "2026-W51",
+    "platform": "linkedin",
+    "title": "How we grew from $0 to $1M ARR with LinkedIn, as a two-person ...",
+    "titleOriginal": "How we grew from $0 to $1M ARR with LinkedIn, as a two-person ...",
+    "summary": "Get inspiration, insight and innovative ideas",
+    "category": "other",
+    "importance": "low",
+    "source": "LinkedIn Marketing Blog",
+    "sourceUrl": "https://www.linkedin.com/business/marketing/blog/startups/linkedin-ads-for-b2b-startups",
+    "tags": [],
+    "fetchedAt": "2026-12-15T20:30:01.768769+08:00",
+    "dateConfidence": "medium",
+    "imageUrl": null
+  },
+  {
+    "id": "pinterest-2026-12-14-002",
+    "date": "2026-12-14",
+    "week": "2026-W51",
+    "platform": "pinterest",
+    "title": "Q5: Your customers aren’t taking the week off. Why are your ads?",
+    "titleOriginal": "Q5: Your customers aren’t taking the week off. Why are your ads?",
+    "summary": "Q5: Your customers aren’t taking the week off. Why are your ads?",
+    "category": "other",
+    "importance": "medium",
+    "source": "Pinterest Business Blog",
+    "sourceUrl": "https://business.pinterest.com/blog/q5-advertising-on-pinterest/",
+    "tags": [],
+    "fetchedAt": "2026-12-15T20:30:01.768769+08:00",
+    "dateConfidence": "medium",
+    "imageUrl": null
+  }
+]
