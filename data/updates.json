@@ -51,6 +51,25 @@
     "imageUrl": null
   },
   {
+    "id": "youtube-2026-12-16-003",
+    "date": "2026-12-16",
+    "week": "2026-W51",
+    "platform": "youtube",
+    "title": "YouTube AAPI Gala honors Lilly Singh and Watcher creators Ryan Bergara and Steven Lim",
+    "titleOriginal": "YouTube AAPI Gala honors Lilly Singh and Watcher creators Ryan Bergara and Steven Lim",
+    "summary": "YouTube honored Lilly Singh, Ryan Bergara and Steven Lim at the fourth annual AAPI Gala, highlighting personal storytelling and cultural specificity across creators.",
+    "category": "api-change",
+    "importance": "medium",
+    "source": "YouTube Official Blog",
+    "sourceUrl": "https://blog.youtube/news-and-events/youtube-aapi-gala-lilly-singh-watcher/",
+    "tags": [
+      "api"
+    ],
+    "fetchedAt": "2026-12-19T04:23:53.330489+08:00",
+    "dateConfidence": "high",
+    "imageUrl": null
+  },
+  {
     "id": "linkedin-2026-12-16-001",
     "date": "2026-12-16",
     "week": "2026-W51",
