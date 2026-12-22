@@ -32,5 +32,41 @@
     "fetchedAt": "2026-12-22T06:56:47.316393+08:00",
     "dateConfidence": "high",
     "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GA_AA_beta_social.max-1440x810.png"
+  },
+  {
+    "id": "snapchat-2026-12-22-001",
+    "date": "2026-12-22",
+    "week": "2026-W52",
+    "platform": "snapchat",
+    "title": "Level Up Your Strategy: How to Win the Next Generation of Gamers on Snapchat",
+    "titleOriginal": "Level Up Your Strategy: How to Win the Next Generation of Gamers on Snapchat",
+    "summary": "Level Up Your Strategy: How to Win the Next Generation of Gamers on Snapchat",
+    "category": "other",
+    "importance": "low",
+    "source": "Snapchat for Business Blog",
+    "sourceUrl": "https://forbusiness.snapchat.com/blog/next-gen-gamers-snapchat",
+    "tags": [],
+    "fetchedAt": "2026-12-23T05:19:51.965489+08:00",
+    "dateConfidence": "medium",
+    "imageUrl": null
+  },
+  {
+    "id": "meta-2026-12-22-001",
+    "date": "2026-12-22",
+    "week": "2026-W52",
+    "platform": "meta",
+    "title": "From Output to Outcome: Transforming Marketing Science in the Era of AI",
+    "titleOriginal": "From Output to Outcome: Transforming Marketing Science in the Era of AI",
+    "summary": "At Meta Marketing Science, we believe that’s why it’s critical to share the early insights that we learned from working with AI internally as well as alongside our partners and clients, so together we shape this future.",
+    "category": "other",
+    "importance": "high",
+    "source": "Meta for Business News",
+    "sourceUrl": "https://www.facebook.com/business/news/transforming-marketing-science-in-the-era-of-ai",
+    "tags": [
+      "ai"
+    ],
+    "fetchedAt": "2026-12-23T05:19:51.965489+08:00",
+    "dateConfidence": "high",
+    "imageUrl": null
   }
 ]
