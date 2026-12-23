@@ -68,5 +68,39 @@
     "fetchedAt": "2026-12-23T05:19:51.965489+08:00",
     "dateConfidence": "high",
     "imageUrl": null
+  },
+  {
+    "id": "youtube-2026-12-23-001",
+    "date": "2026-12-23",
+    "week": "2026-W52",
+    "platform": "youtube",
+    "title": "Emily D. Baker on the power of live streaming and memberships",
+    "titleOriginal": "Emily D. Baker on the power of live streaming and memberships",
+    "summary": "",
+    "category": "other",
+    "importance": "medium",
+    "source": "YouTube Official Blog",
+    "sourceUrl": "https://blog.youtube/creator-and-artist-stories/youtube-live-features-monetization-emily-d-baker/",
+    "tags": [],
+    "fetchedAt": "2026-12-24T05:08:25.046066+08:00",
+    "dateConfidence": "high",
+    "imageUrl": null
+  },
+  {
+    "id": "meta-2026-12-23-001",
+    "date": "2026-12-23",
+    "week": "2026-W52",
+    "platform": "meta",
+    "title": "Q5 Marketing for Mobile Game Developers: 2026 Update",
+    "titleOriginal": "Q5 Marketing for Mobile Game Developers: 2026 Update",
+    "summary": "Learn more about the period from late December to mid-January, known as the fifth quarter (Q5) and how it offers a cost-effective marketing opportunity for game developers.",
+    "category": "api-change",
+    "importance": "medium",
+    "source": "Meta for Business News",
+    "sourceUrl": "https://www.facebook.com/business/news/q5marketing-for-mobile-game-developers-2026-updates",
+    "tags": [],
+    "fetchedAt": "2026-12-24T05:08:25.046066+08:00",
+    "dateConfidence": "high",
+    "imageUrl": null
   }
 ]
